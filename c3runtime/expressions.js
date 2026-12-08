@@ -547,6 +547,9 @@ const C3 = globalThis.C3
         MultiplayerLaunchRoomId() {
             return window.bridge.multiplayer.launchRoomId || ''
         },
+        MultiplayerInviteLink() {
+            return this.multiplayerInviteLink || ''
+        },
         MultiplayerLastErrorCode() {
             return this.multiplayerLastErrorCode || ''
         },

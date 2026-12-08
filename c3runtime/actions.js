@@ -838,6 +838,25 @@ const C3 = globalThis.C3
             })
         },
 
+        MultiplayerGetInviteLink() {
+            this.isLastActionCompletedSuccessfully = false
+            this.multiplayerLastErrorCode = ''
+            this.multiplayerInviteLink = ''
+
+            return new Promise(resolve => {
+                window.bridge.multiplayer.getInviteLink()
+                    .then(link => {
+                        this.isLastActionCompletedSuccessfully = true
+                        this.multiplayerInviteLink = link || ''
+                    })
+                    .catch(error => this.setMultiplayerError(error))
+                    .finally(() => {
+                        this._trigger(this.conditions.OnMultiplayerGetInviteLinkCompleted)
+                        resolve()
+                    })
+            })
+        },
+
         MultiplayerLeaveRoom() {
             window.bridge.multiplayer.leaveRoom()
         },

@@ -39,6 +39,7 @@ const C3 = globalThis.C3
             this.multiplayerLastMessage = null
             this.multiplayerLastRoomLeftReason = ''
             this.multiplayerLastErrorCode = ''
+            this.multiplayerInviteLink = ''
 
             // combo items order must match aces.json
             this.multiplayerStates = ['disconnected', 'connecting', 'connected', 'reconnecting']

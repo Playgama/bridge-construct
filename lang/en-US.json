@@ -607,6 +607,11 @@
                         "display-text": "Is Multiplayer Invite Supported",
                         "description": "Is Multiplayer Invite Supported"
                     },
+                    "is-multiplayer-invite-link-supported": {
+                        "list-name": "IsMultiplayerInviteLinkSupported",
+                        "display-text": "Is Multiplayer Invite Link Supported",
+                        "description": "Is Multiplayer Invite Link Supported"
+                    },
                     "has-multiplayer-launch-room-id": {
                         "list-name": "HasMultiplayerLaunchRoomId",
                         "display-text": "Has Multiplayer Launch Room Id",
@@ -702,6 +707,11 @@
                         "list-name": "OnMultiplayerInviteToRoomCompleted",
                         "display-text": "On Multiplayer Invite To Room Completed",
                         "description": "On Multiplayer Invite To Room Completed"
+                    },
+                    "on-multiplayer-get-invite-link-completed": {
+                        "list-name": "OnMultiplayerGetInviteLinkCompleted",
+                        "display-text": "On Multiplayer Get Invite Link Completed",
+                        "description": "On Multiplayer Get Invite Link Completed"
                     }
                 },
                 "actions": {
@@ -1227,6 +1237,11 @@
                         "list-name": "MultiplayerInviteToRoom",
                         "display-text": "Multiplayer Invite To Room",
                         "description": "Multiplayer Invite To Room. Options are taken from Add Action Parameter: text, image"
+                    },
+                    "multiplayer-get-invite-link": {
+                        "list-name": "MultiplayerGetInviteLink",
+                        "display-text": "Multiplayer Get Invite Link",
+                        "description": "Get a link to the current room to share in any way; read it with MultiplayerInviteLink"
                     },
                     "multiplayer-leave-room": {
                         "list-name": "MultiplayerLeaveRoom",
@@ -1880,6 +1895,10 @@
                     "multiplayer-launch-room-id": {
                         "translated-name": "MultiplayerLaunchRoomId",
                         "description": "Room ID from the invite link the game was opened with"
+                    },
+                    "multiplayer-invite-link": {
+                        "translated-name": "MultiplayerInviteLink",
+                        "description": "Link to the room from the last Multiplayer Get Invite Link"
                     },
                     "multiplayer-last-error-code": {
                         "translated-name": "MultiplayerLastErrorCode",

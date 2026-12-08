@@ -1870,6 +1870,10 @@
                 "scriptName": "IsMultiplayerInviteSupported"
             },
             {
+                "id": "is-multiplayer-invite-link-supported",
+                "scriptName": "IsMultiplayerInviteLinkSupported"
+            },
+            {
                 "id": "has-multiplayer-launch-room-id",
                 "scriptName": "HasMultiplayerLaunchRoomId"
             },
@@ -1992,6 +1996,13 @@
                 "isTrigger": true,
                 "isInvertible": false,
                 "isCompatibleWithTriggers": false
+            },
+            {
+                "id": "on-multiplayer-get-invite-link-completed",
+                "scriptName": "OnMultiplayerGetInviteLinkCompleted",
+                "isTrigger": true,
+                "isInvertible": false,
+                "isCompatibleWithTriggers": false
             }
         ],
         "actions": [
@@ -2040,6 +2051,11 @@
             {
                 "id": "multiplayer-invite-to-room",
                 "scriptName": "MultiplayerInviteToRoom",
+                "isAsync": true
+            },
+            {
+                "id": "multiplayer-get-invite-link",
+                "scriptName": "MultiplayerGetInviteLink",
                 "isAsync": true
             },
             {
@@ -2147,6 +2163,11 @@
             {
                 "id": "multiplayer-launch-room-id",
                 "expressionName": "MultiplayerLaunchRoomId",
+                "returnType": "string"
+            },
+            {
+                "id": "multiplayer-invite-link",
+                "expressionName": "MultiplayerInviteLink",
                 "returnType": "string"
             },
             {

@@ -427,6 +427,10 @@ const C3 = globalThis.C3
             return window.bridge.multiplayer.isInviteSupported
         },
 
+        IsMultiplayerInviteLinkSupported() {
+            return window.bridge.multiplayer.isInviteLinkSupported
+        },
+
         HasMultiplayerLaunchRoomId() {
             return typeof window.bridge.multiplayer.launchRoomId === 'string' && window.bridge.multiplayer.launchRoomId !== ''
         },
@@ -492,6 +496,10 @@ const C3 = globalThis.C3
         },
 
         OnMultiplayerInviteToRoomCompleted() {
+            return true
+        },
+
+        OnMultiplayerGetInviteLinkCompleted() {
             return true
         },
 
