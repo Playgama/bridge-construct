@@ -202,6 +202,10 @@
                 "scriptName": "IsPlayerAuthorizationSupported"
             },
             {
+                "id": "is-player-edit-profile-supported",
+                "scriptName": "IsPlayerEditProfileSupported"
+            },
+            {
                 "id": "is-player-authorized",
                 "scriptName": "IsPlayerAuthorized"
             },
@@ -212,6 +216,13 @@
             {
                 "id": "on-authorize-player-completed",
                 "scriptName": "OnAuthorizePlayerCompleted",
+                "isTrigger": true,
+                "isInvertible": false,
+                "isCompatibleWithTriggers": false
+            },
+            {
+                "id": "on-edit-player-profile-completed",
+                "scriptName": "OnEditPlayerProfileCompleted",
                 "isTrigger": true,
                 "isInvertible": false,
                 "isCompatibleWithTriggers": false
@@ -235,6 +246,11 @@
             {
                 "id": "authorize-player",
                 "scriptName": "AuthorizePlayer",
+                "isAsync": true
+            },
+            {
+                "id": "edit-player-profile",
+                "scriptName": "EditPlayerProfile",
                 "isAsync": true
             }
         ],

@@ -57,6 +57,9 @@ const C3 = globalThis.C3
         IsPlayerAuthorizationSupported() {
             return window.bridge.player.isAuthorizationSupported
         },
+        IsPlayerEditProfileSupported() {
+            return window.bridge.player.isEditProfileSupported
+        },
         IsPlayerAuthorized() {
             return window.bridge.player.isAuthorized
         },
@@ -64,6 +67,9 @@ const C3 = globalThis.C3
             return window.bridge.player.isGuest
         },
         OnAuthorizePlayerCompleted() {
+            return true
+        },
+        OnEditPlayerProfileCompleted() {
             return true
         },
         DoesPlayerHaveName() {

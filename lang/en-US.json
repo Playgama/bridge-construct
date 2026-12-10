@@ -95,6 +95,11 @@
                         "display-text": "Is Player Authorization Supported",
                         "description": "Is Player Authorization Supported"
                     },
+                    "is-player-edit-profile-supported": {
+                        "list-name": "IsPlayerEditProfileSupported",
+                        "display-text": "Is Player Edit Profile Supported",
+                        "description": "Is Player Edit Profile Supported"
+                    },
                     "is-player-authorized": {
                         "list-name": "IsPlayerAuthorized",
                         "display-text": "Is Player Authorized",
@@ -109,6 +114,11 @@
                         "list-name": "OnAuthorizePlayerCompleted",
                         "display-text": "On Authorize Player Completed",
                         "description": "On Authorize Player Completed"
+                    },
+                    "on-edit-player-profile-completed": {
+                        "list-name": "OnEditPlayerProfileCompleted",
+                        "display-text": "On Edit Player Profile Completed",
+                        "description": "On Edit Player Profile Completed"
                     },
                     "does-player-have-name": {
                         "list-name": "DoesPlayerHaveName",
@@ -789,6 +799,11 @@
                         "list-name": "AuthorizePlayer",
                         "display-text": "Authorize Player",
                         "description": "Authorize Player"
+                    },
+                    "edit-player-profile": {
+                        "list-name": "EditPlayerProfile",
+                        "display-text": "Edit Player Profile",
+                        "description": "Open the platform profile editor; on success PlayerName and PlayerPhoto hold the new values"
                     },
                     "append-storage-data-get-request": {
                         "list-name": "AppendStorageDataGetRequest",

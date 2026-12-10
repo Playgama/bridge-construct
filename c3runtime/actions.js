@@ -96,6 +96,20 @@ const C3 = globalThis.C3
                     })
             })
         },
+        EditPlayerProfile() {
+            this.isLastActionCompletedSuccessfully = false
+            return new Promise(resolve => {
+                window.bridge.player.editProfile()
+                    .then(() => {
+                        this.isLastActionCompletedSuccessfully = true
+                    })
+                    .catch(error => console.log(error))
+                    .finally(() => {
+                        this._trigger(this.conditions.OnEditPlayerProfileCompleted)
+                        resolve()
+                    })
+            })
+        },
 
 
         // storage
