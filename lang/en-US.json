@@ -1209,12 +1209,12 @@
                     "multiplayer-create-room": {
                         "list-name": "MultiplayerCreateRoom",
                         "display-text": "Multiplayer Create Room",
-                        "description": "Multiplayer Create Room. Options are taken from Add Action Parameter: maxPlayers, isVisible, isOpen, filter.*, properties.*, playerName, playerProperties.*, syncState, syncState.updatesPerSecond"
+                        "description": "Multiplayer Create Room. Options are taken from Add Action Parameter: maxPlayers, isVisible, isOpen, filter.*, properties.*, playerProperties.*, syncState, syncState.updatesPerSecond"
                     },
                     "multiplayer-join-room": {
                         "list-name": "MultiplayerJoinRoom",
                         "display-text": "Multiplayer Join Room. Room ID: [b]{0}[/b].",
-                        "description": "Multiplayer Join Room. Options are taken from Add Action Parameter: playerName, playerProperties.*, syncState, syncState.updatesPerSecond",
+                        "description": "Multiplayer Join Room. Options are taken from Add Action Parameter: playerProperties.*, syncState, syncState.updatesPerSecond",
                         "params": {
                             "room-id": {
                                 "name": "Room ID",
@@ -1225,7 +1225,7 @@
                     "multiplayer-join-or-create-room": {
                         "list-name": "MultiplayerJoinOrCreateRoom",
                         "display-text": "Multiplayer Join Or Create Room",
-                        "description": "Multiplayer Join Or Create Room. Joins a public room with the same maxPlayers and exactly the same filter, or creates one. Options are taken from Add Action Parameter: maxPlayers, filter.*, properties.*, playerName, playerProperties.*, syncState, syncState.updatesPerSecond"
+                        "description": "Multiplayer Join Or Create Room. Joins a public room with the same maxPlayers and exactly the same filter, or creates one. Options are taken from Add Action Parameter: maxPlayers, filter.*, properties.*, playerProperties.*, syncState, syncState.updatesPerSecond"
                     },
                     "multiplayer-get-rooms": {
                         "list-name": "MultiplayerGetRooms",

@@ -727,7 +727,7 @@ const C3 = globalThis.C3
         },
 
         // multiplayer
-        // Room options (maxPlayers, isVisible, isOpen, filter, limit, properties, playerName, playerProperties, syncState)
+        // Room options (maxPlayers, isVisible, isOpen, filter, limit, properties, playerProperties, syncState)
         // are taken from the action parameters container
         MultiplayerCreateRoom() {
             this.isLastActionCompletedSuccessfully = false
